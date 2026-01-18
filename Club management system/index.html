@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Club Management System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>CLUB MANAGEMENT SYSTEM</h1>
+</header>
+
+<nav>
+    <a href="#members">Members</a>
+    <a href="#events">Events</a>
+    <a href="#attendance">Attendance</a>
+</nav>
+
+
+<section id="members">
+<h2>Members</h2>
+<div class="card">   
+    <form id="memberForm">
+    <div class="form-row">
+        <label for="name">Name</label>  
+        <input type="text" id="name" placeholder="SAKSHAM RAJ SINGH " required>
+    </div>
+    <div class="form-row">
+        <label for="reg">Registration No</label>  
+        <input type="text" id="reg" placeholder="24BDS0100 " pattern="2[0-9][A-Z]{3}[0-9]{4}" required>
+    </div>
+    <div class="form-row">
+        <label for="role">Role</label>  
+        <input type="text" id="role" placeholder="Development Head" required>
+    </div>
+    <div class="form-row">
+        <label for="contact">Contact</label>  
+        <input type="tel" id="contact" placeholder="9771911938" pattern="[6-9]{1}[0-9]{9}" required>
+    </div>
+    <button>Add Member</button>
+    </form>
+    <table>
+    <thead>
+    <tr>
+        <th>Name</th>
+        <th>Reg No</th>
+        <th>Role</th>
+        <th>Contact</th>
+        <th>Action</th>
+    </tr>
+    </thead>
+    <tbody id="memberTable"></tbody>
+    </table>
+    </div>
+    </section>
+</div>
+
+
+<section id="events">
+<h2>Events</h2>
+<div class="card">
+<form id="eventForm">
+    <div class="form-row">
+        <label>Event Name</label>
+        <input type="text" id="eventName" placeholder="HP Event" required>
+    </div>
+    <div class="form-row">
+        <label>Date</label>
+        <input type="date" id="eventDate" required>
+    </div>
+    <div class="form-row">
+        <label>Time</label>
+        <input type="time" id="eventTime"  required>
+    </div>
+    <div class="form-row">
+        <label>Description</label>
+        <textarea id="eventDesc" placeholder="Collaboration of IEEE-TEMS with HP."></textarea>
+    </div>
+    <button>Add Event</button>
+</form>
+<table>
+<thead>
+<tr>
+    <th>Name</th>
+    <th>Date</th>
+    <th>Time</th>
+    <th>Description</th>
+</tr>
+</thead>
+<tbody id="eventTable"></tbody>
+</table>
+</div>
+</section>
+
+
+<section id="attendance">
+<h2>Attendance</h2>
+<div class="card">
+<select id="eventSelect"></select>
+<table>
+<thead>
+<tr>
+    <th>Name</th>
+    <th>Status</th>
+</tr>
+</thead>
+<tbody id="attendanceTable"></tbody>
+</table>
+<button onclick="saveAttendance()">Save Attendance</button>
+<div id="summary"></div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 IEEE - TEMS Club Management System done by:</p>
+<p>SAKSHAM RAJ SINGH - 24BDS0100</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
